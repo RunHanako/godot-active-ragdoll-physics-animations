@@ -15,8 +15,15 @@ dest_files=["res://.godot/imported/archetype_humanoid_interpolated.glb-7cb80fc13
 
 nodes/root_type="Node3D"
 nodes/root_name="Scene Root"
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true
 nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
 meshes/ensure_tangents=true
 meshes/generate_lods=false
 meshes/create_shadow_meshes=false
@@ -28,13 +35,18 @@ animation/import=true
 animation/fps=30
 animation/trimming=false
 animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
 import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
 _subresources={
 "animations": {
 "Catch_2": {
 "save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://active_ragdoll/art/models/axe_man/animations/catch2.res",
 "save_to_file/keep_custom_tracks": true,
-"save_to_file/path": "res://active_ragdoll/art/models/archetype_humanoid/animations/catch2.res",
+"save_to_file/path": "uid://t3gswc8g70os",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
@@ -3631,8 +3643,9 @@ _subresources={
 },
 "Recall": {
 "save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://active_ragdoll/art/models/axe_man/animations/catch.res",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "res://active_ragdoll/art/models/archetype_humanoid/animations/catch.res",
+"save_to_file/path": "uid://b43rjc8mydkba",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
@@ -9028,8 +9041,9 @@ _subresources={
 },
 "Throw": {
 "save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://active_ragdoll/art/models/axe_man/animations/throw.res",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "res://active_ragdoll/art/models/archetype_humanoid/animations/throw.res",
+"save_to_file/path": "uid://cw58mibh6dscr",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
@@ -10827,8 +10841,9 @@ _subresources={
 },
 "Throw_2": {
 "save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://active_ragdoll/art/models/axe_man/animations/retry_throw2.res",
 "save_to_file/keep_custom_tracks": true,
-"save_to_file/path": "res://active_ragdoll/art/models/archetype_humanoid/animations/retry_throw2.res",
+"save_to_file/path": "uid://c1tvldnc37nf5",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
@@ -19827,7 +19842,7 @@ _subresources={
 "import/skip_import": true
 },
 "PATH:Armature/Skeleton3D": {
-"retarget/bone_map": Resource("res://active_ragdoll/art/models/archetype_humanoid/archetype_humanoid_bone_map.tres"),
+"retarget/bone_map": Resource("uid://fud02usf8rs", "res://active_ragdoll/art/models/archetype_humanoid/archetype_humanoid_bone_map.tres"),
 "retarget/bone_renamer/unique_node/skeleton_name": "InterpolatedGeneralSkeleton",
 "retarget/remove_tracks/unmapped_bones": true,
 "retarget/rest_fixer/fix_silhouette/enable": true,
@@ -19838,8 +19853,6 @@ _subresources={
 }
 }
 }
-fbx/importer=0
-fbx/allow_geometry_helper_nodes=false
-fbx/embedded_image_handling=1
 gltf/naming_version=0
 gltf/embedded_image_handling=1
+gltf/texture_map_mode=0

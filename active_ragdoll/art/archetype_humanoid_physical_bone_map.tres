@@ -1,4 +1,4 @@
-[gd_resource type="BoneMap" load_steps=2 format=3 uid="uid://ddla6pv3veof2"]
+[gd_resource type="BoneMap" format=3 uid="uid://ddla6pv3veof2"]
 
 [sub_resource type="SkeletonProfileHumanoid" id="SkeletonProfileHumanoid_n4mqh"]
 

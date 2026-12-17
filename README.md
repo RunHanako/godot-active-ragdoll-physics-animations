@@ -1,6 +1,6 @@
 # Active Ragdoll
 
-A basic implementation of Active ragdolls in the style of Unreals Physical animations.
+A basic implementation of Active ragdolls in the style of Unreals Physical animations. Updated for Godot Engine 4.8.
 
 ## References
 
